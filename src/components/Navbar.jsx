@@ -26,6 +26,7 @@ export default function Navbar({ activeNav, onSelectNav }) {
                   <button
                     type="button"
                     className={`nav-link-ri ${isGroupActive ? 'active' : ''}`}
+                    title={item.label}
                     onClick={() => {
                       if (item.children) {
                         toggleGroup(item.id);

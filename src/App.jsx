@@ -5,7 +5,7 @@ import Header from './components/common/Header';
 import Content from './components/layout/Content';
 
 function App() {
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(true);
   const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const [activeNav, setActiveNav] = useState('ecommerce');
   const [searchQuery, setSearchQuery] = useState('');
