@@ -1,74 +1,64 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');
 
 :root {
-  font-family: "Inter", sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --vz-body-bg: #f3f3f9;
+  --vz-card-bg: #ffffff;
+  --vz-header-bg: #ffffff;
+  --vz-sidebar-bg: #405189;
+  --vz-sidebar-border: rgba(255, 255, 255, 0.08);
+  --vz-sidebar-menu-color: #abb9e8;
+  --vz-sidebar-menu-hover: #ffffff;
+  --vz-sidebar-title-color: #838fb9;
+  --vz-heading-color: #495057;
+  --vz-body-color: #495057;
+  --vz-muted-color: #878a99;
+  --vz-border-color: #e9ebec;
+  --vz-light-bg: #f3f6f9;
+  --vz-input-bg: #f3f3f9;
+  --vz-primary: #405189;
+  --vz-secondary: #3577f1;
+  --vz-success: #0ab39c;
+  --vz-info: #299cdb;
+  --vz-warning: #f7b84b;
+  --vz-danger: #f06548;
+  --vz-card-shadow: 0 1px 2px rgba(56, 65, 74, 0.15);
 }
 
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
+[data-theme="dark"] {
+  --vz-body-bg: #1a1d21;
+  --vz-card-bg: #212529;
+  --vz-header-bg: #292e32;
+  --vz-sidebar-bg: #212529;
+  --vz-sidebar-border: #32383e;
+  --vz-heading-color: #ced4da;
+  --vz-body-color: #ced4da;
+  --vz-muted-color: #878a99;
+  --vz-border-color: #32383e;
+  --vz-light-bg: #282c31;
+  --vz-input-bg: #202328;
+  --vz-card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
 }
 
-a:hover {
-  color: #535bf2;
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: "Inter", sans-serif !important;
+  font-family: "Poppins", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--vz-body-color) !important;
+  background-color: var(--vz-body-bg) !important;
+  -webkit-font-smoothing: antialiased;
   min-height: 100vh;
-  background-color: #F7F7FE !important;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+a {
+  text-decoration: none;
 }
 
 button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
   font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-
-button:hover {
-  border-color: #646cff;
-}
-
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
-}
-
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-
-  a:hover {
-    color: #747bff;
-  }
-
-  button {
-    background-color: #f9f9f9;
-  }
 }
